@@ -33,6 +33,6 @@ Bu sistem, güzellik merkezlerinin günlük operasyonlarını kolaylaştırmak a
 
 ## Ekran Görüntüleri
 
-![Giris Ekrani](screenshot/girisEkrani.png)
+![Giris Ekrani](screenshots/girisEkrani.png)
 ![Loading Ekrani](screenshots/loadingEkrani.png)
 ![Ana Ekran](screenshots/anasayfa.png)
